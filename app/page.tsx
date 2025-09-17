@@ -5,7 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { Star, Clock, Users, Award, ArrowRight, Play } from 'lucide-react'
+import { Star, Award, ArrowRight, Play } from 'lucide-react'
 
 // Register GSAP plugins
 if (typeof window !== 'undefined') {

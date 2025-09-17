@@ -1,7 +1,6 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import Image from 'next/image'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { 
@@ -144,7 +143,7 @@ const Contact = () => {
               Get in Touch
             </h1>
             <p className="text-xl md:text-2xl text-orange-100 max-w-3xl mx-auto">
-              We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+              We had love to hear from you. Send us a message and we will respond as soon as possible.
             </p>
           </div>
         </div>
@@ -228,7 +227,7 @@ const Contact = () => {
                   Send us a Message
                 </h2>
                 <p className="text-xl text-gray-600">
-                  Fill out the form below and we'll get back to you within 24 hours.
+                  Fill out the form below and we will get back to you within 24 hours.
                 </p>
               </div>
 
@@ -236,7 +235,7 @@ const Contact = () => {
                 <div className="bg-green-50 border border-green-200 rounded-lg p-8 text-center">
                   <CheckCircle className="h-16 w-16 text-green-500 mx-auto mb-4" />
                   <h3 className="text-2xl font-bold text-green-900 mb-2">Message Sent!</h3>
-                  <p className="text-green-700">Thank you for your message. We'll get back to you soon.</p>
+                  <p className="text-green-700">Thank you for your message. We will get back to you soon.</p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
